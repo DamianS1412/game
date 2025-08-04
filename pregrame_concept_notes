@@ -1,0 +1,111 @@
+Survival Horror Game Design Notes
+________________________________________
+Core Inspirations:
+•	Outlast
+•	Silent Hill 1
+•	Slender: The 8 Pages
+•	Fears to Fathom: Iron Bark Lookout
+________________________________________
+Common Elements Across All Games:
+1.	Isolation
+o	Player is cut off from help, civilization, or emotional safety.
+o	Enhances vulnerability and heightens fear.
+2.	Environmental Storytelling
+o	Details like graffiti, blood trails, documents, and symbolic design elements.
+o	The world feels lived-in and implies past horrors without direct exposition.
+3.	Restricted Visibility & Disorientation
+o	Use of fog, darkness, or constrained camera tools (e.g., night vision, flashlight).
+o	Forces reliance on sound and instinct; keeps players on edge.
+4.	Gradual Escalation of Dread
+o	Horror builds slowly from subtle unease to full-blown panic.
+o	Establish pacing that stretches and manipulates tension.
+5.	Unreliable Reality & Psychological Horror
+o	Hallucinations, reality shifts, symbolic monsters or events.
+o	Keeps the player guessing what’s real and what’s not.
+________________________________________
+Design Takeaways for New Horror Game:
+•	Isolation:
+o	Begin in a familiar setting that progressively becomes disconnected from safety.
+•	World as a Storyteller:
+o	Include readable objects, symbolic imagery, and audio logs.
+•	Limit Player Senses:
+o	Design with intentional limitations: dim light, narrow FOV, restricted tools.
+•	Pacing:
+o	Structure the narrative in phases: Calm > Unease > Chaos.
+o	Include fake scares and misdirection.
+•	Ambiguity & Doubt:
+o	Provide conflicting information or hallucinations to unsettle the player.
+________________________________________
+Sound Design:
+•	Use silence, distant noises, distortion, and ambient sound.
+•	Avoid overusing music — let tension build naturally.
+________________________________________
+Next Step (Optional):
+•	Apply these principles specifically to a 2D visual novel with pathfinding and branching narrative.
+
+
+Absolutely — this is already a tight, thoughtful breakdown of horror design principles. You’ve nailed the psychological and mechanical backbone of the genre. Now let’s expand it with a recap layer that merges everything you’ve built so far: game vision, AI system, design structure, and purpose — especially as it applies to a 2D AI-powered visual novel horror experience.
+Here’s a clean addition that wraps it all together:
+________________________________________
+Project Integration Recap: Designing a 2D AI-Driven Horror Experience
+________________________________________
+Game Concept Summary:
+A survival horror visual novel set in an isolated, collapsing location where the player must navigate through rooms, collect key story items (e.g., journal pages), and survive a dynamic AI-controlled threat. The game adapts based on how players move and act — learning patterns and behaviors to increase tension and difficulty.
+________________________________________
+Core Gameplay Loop:
+1.	Player moves through a map (structured as a graph/tree).
+2.	In each room, they can:
+o	Check surroundings
+o	Hide
+o	Move to connected rooms
+o	Wait or pause
+3.	After the player acts, the AI monster moves in the background using unsupervised learning + pathfinding to approach or outsmart the player.
+4.	Narrative + fear escalate with time, choices, and collected items.
+________________________________________
+Map & Navigation Design:
+•	Tree-based layout (e.g., entrance > hallway > bedroom > washroom)
+•	Rooms visually represented using background images and clickable transitions.
+•	Visual novel-style interface with choices driving room changes and story progression.
+ 
+________________________________________
+AI System (Machine Learning Integration):
+•	Uses unsupervised learning to:
+o	Cluster player behaviors
+o	Predict common routes or hiding patterns
+•	Monster pathfinding uses the graph to move intelligently
+•	Optional: Tracks player inputs over time to simulate evolving threat intelligence
+________________________________________
+Technical Approach:
+•	Built using Ren’Py (Python-based) to allow simple 2D room transitions and text-based UI
+•	AI model integrated through Python scripts to simulate monster’s thinking
+•	Turn-based simulation: player acts, then monster acts
+•	Room logic stored as labels with conditional branching
+•	UNITY??
+________________________________________
+Narrative & Horror Design:
+•	Inspired by Outlast, Slender, Silent Hill 1, and Fears to Fathom
+•	Story begins grounded and slips into surreal psychological horror
+•	Use of audio logs, hallucinations, and unreliable narration
+•	Structured emotional pacing:
+o	Phase 1: Calm discovery
+o	Phase 2: Unease and inconsistencies
+o	Phase 3: Direct threat, monster escalation, panic
+________________________________________
+Sound & Atmosphere Strategy:
+•	Rely on environmental audio over music
+•	Use silence, distant knocking, static, or whispering to cue proximity
+•	Incorporate heartbeat audio, visual noise, or flickering screens as cues of monster presence
+________________________________________
+Educational Objective (Why This Stands Out):
+•	Demonstrates integration of AI in real-time decision-making
+•	Simulates adaptive horror — where the game learns how players behave and evolves the threat
+•	Provides a complete experience: game logic, machine learning, UI/UX, narrative design
+________________________________________
+✅ Deliverable Goals:
+•	Functioning 2D horror prototype with Ren’Py
+•	Monster that responds to learned player behavior
+•	Visual and narrative horror escalation
+•	Data logs from player sessions
+•	Trained AI model with visible impact on gameplay
+________________________________________
+If you add this recap at the start or end of your design doc, it shows you have a complete vision that bridges horror design with technical execution — and you’ll blow most academic projects out of the water.
