@@ -1,0 +1,100 @@
+Bahria University, Lahore Campus
+Department of Computer Sciences
+(Spring 2025)
+
+
+
+
+
+
+
+Topic: Echo in the Dark: An AI-Powered Horror Simulation
+ 
+Submitted By:
+Muhammad Danish Nadeem
+03-134222-061
+Muhammad Samiullah 
+03-134222-074
+Safwaan Saleem
+03-134222-096
+
+Submitted to:
+Miss Mehreen Tariq 
+
+1. Project Title and Overview
+Title: Echo in the Dark: An AI-Powered Horror Simulation
+Overview: 
+This project simulates a 2D horror survival game where an AI-controlled monster predicts player movement using supervised machine learning. The model is trained on labeled movement data from players to anticipate future positions or behaviors. Based on these predictions, the monster dynamically finds the shortest or most effective path to catch the player using algorithms like A*. The project focuses on data-driven behavior prediction and intelligent pathfindi
+2. Dataset Details
+•	Dataset Source: In-house collection via beta testers navigating a 2D room-based map. Each tester's actions are logged.
+•	Dataset Characteristics:
+o	Type: Tabular time-series data
+o	Features:
+	Timestamp
+	Player’s current (x, y) coordinates
+	Previous N movement steps
+	Current room ID
+	Player action (e.g., move, check, hide, idle)
+	Movement direction
+	Labels (target variable):
+	Next player position (x, y) OR
+	Next player action (move, hide, idle)
+o	Estimated Size: ~1000-3000 sequences depending on number of testers
+o	Preprocessing: 
+	One-hot encoding of categorical features (actions, rooms)
+	Normalization of numeric features (position, direction)
+	Handling missing values or idle frames
+	Sequence windowing (for models that require time-series)
+o	Dataset Link: To be hosted on Google Drive/GitHub once compiled.
+3. Artificial Intelligence Project Pipeline
+•	Data Preprocessing:
+o	Normalize position and direction vectors
+o	Convert sequential data into training samples
+o	Encode labels and input features
+o	Split into training and test sets
+•	Model Selection:
+o	Decision Tree Classifier — interpretable prediction logic
+o	Random Forest — for ensemble accuracy
+o	Logistic Regression (for action classification)
+o	K-Nearest Neighbors (for position-based prediction)
+o	Optional: LSTM for temporal sequence prediction
+•	Training and Testing:
+o	70% Train / 30% Test split
+o	Model trained on labeled data (player movement → next move)
+o	Evaluate performance on held-out test set  
+•	Evaluation Metrics:
+o	Prediction Accuracy (next move)
+o	Precision/Recall for chase success
+o	Confusion matrix ton observe misclassification
+o	Time-to-Catch metric to measure gameplay impact. 
+4. Methodology
+•	Step-by-step:
+1.	Collect player movement data in a grid-based 2D map
+2.	Format the data with timestamped actions and positions
+3.	Preprocess the data and label it (e.g., next room, next move)
+4.	Train a supervised model on this labeled dataset
+5.	Use prediction to anticipate player path
+6.	Combine predicted movement with A* pathfinding for monster response
+7.	Visualize the behavior on a 2D map simulation
+•	Tools and Libraries:
+o	Language: Python
+o	Libraries: NumPy, Pandas, scikit-learn, Matplotlib (for map plotting), seaborn
+o	Environment: Google Colab or Jupyter Notebook
+•	Model Architecture:
+o	For tabular prediction:
+	Input: player’s last N moves + position
+	Output: predicted next move or room
+o	For sequence models (optional):
+	LSTM network with time-series input
+	Dense layer for classification
+5. Novelty of the Project
+This project introduces an AI system that learns from real player behavior to make smart, predictive decisions in a horror game setting. Rather than chasing the player via random patrol or scripted triggers, the monster adapts to learned strategies from past data. This creates more intelligent and terrifying gameplay experiences. The use of supervised ML in horror dynamics is a modern enhancement to traditional finite-state enemy behavior.
+6. Expected Results
+•	Predictions: The model should predict the player’s next action/location with 70–90% accuracy after training
+•	Challenges:
+o	Behavior-based pathfinding will increase monster efficiency
+o	Initial limitation: model may perform poorly with sparse data or high randomness
+•	Potential Impact:
+Potential improvements include deeper time-based learning with LSTM and expansion into multiplayer behavior modeling
+7. Conclusion
+“Echo in the Dark” demonstrates the power of supervised machine learning in creating dynamic and adaptive enemies in horror gameplay. By learning from player behavior, the AI becomes less predictable and more challenging. This simulation proves how AI can redefine player-AI interactions in video games by offering smarter threats and enhanced immersion.
